@@ -5,6 +5,16 @@ BKind is a lightweight Instagram comment moderation tool. Paste any public Insta
 
 ---
 
+## Tech Stack
+
+* **Backend & API:** Python, FastAPI, Uvicorn, Pydantic, Server-Sent Events (SSE), `asyncio`
+* **Scraping & Automation:** Playwright (Chromium + JavaScript DOM extraction)
+* **AI Moderation:** Groq Python SDK (`groq`) with automatic model discovery & rate-limit handling
+* **Frontend:** Vanilla HTML5, CSS3 (glassmorphism & responsive design), JavaScript (`EventSource` SSE, client-side `.txt` Blob export), Google Fonts (`Pixelify Sans`, `IBM Plex Mono`)
+* **Config & Tooling:** `python-dotenv`, Python `venv`
+
+---
+
 ## Project Structure
 
 ```text
